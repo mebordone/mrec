@@ -1,0 +1,48 @@
+# Entorno virtual
+.venv/
+venv/
+env/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+*.egg
+
+# Herramientas / IDE
+.cursor/
+.idea/
+.vscode/
+*.swp
+*~
+
+# Secretos y config local
+.env
+.env.*
+
+# Grabaciones y salidas generadas en runtime
+recordings/
+*.wav
+*.mp3
+
+# Caché de modelos (si se descargan en el proyecto)
+models/
+.cache/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Medios de entrada (no versionar archivos grandes)
+*.mp4
+*.webm
+*.mkv
+*.mov
+*.m4a
+*.ogg
+*.flac
+*.opus
+*.part
